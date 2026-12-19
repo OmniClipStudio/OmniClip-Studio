@@ -28,19 +28,7 @@ Turn raw footage or ideas into viral videos on autopilot — complete with keyfr
 
 ---
 
-## 📸 Screenshots
 
-| Trend Radar & Viral Analytics | Pipeline & Ready Clips |
-| --- | --- |
-| ![Trend Radar](docs/screenshots/01_trend_radar.png) | ![Ready Clips](docs/screenshots/02_pipeline_ready_clips.png) |
-
-| AI Cartoon & Story Generator | System Settings |
-| --- | --- |
-| ![AI Cartoon](docs/screenshots/03_pipeline_ai_cartoon.png) | ![Settings](docs/screenshots/04_settings_general.png) |
-
-<p align="center">
-  <img src="docs/screenshots/05_settings_preview_ai.png" alt="Safe Zone Preview & AI Providers" width="480" />
-</p>
 
 ---
 
